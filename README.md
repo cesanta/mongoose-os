@@ -104,5 +104,6 @@ Detailed articles and expert content focused on embedded network technologies:
 - [Ethernet over 802.15.4 radio](https://mongoose.ws/articles/ethernet-over-802154-radio/)
 - [Debug ESP32 crashes in production](https://mongoose.ws/articles/esp32-crashes-in-production/)
 - [Ethernet on nRF52840 over USB and BLE radio](https://mongoose.ws/articles/ethernet-on-nrf52/)
+- [Ethernet over USB explained](https://mongoose.ws/articles/ethernet-over-usb-explained/)
 
 
